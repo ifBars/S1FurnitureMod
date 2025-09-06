@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FurnitureMod", "FurnitureMod.csproj", "{BB6F3556-FE42-450F-AA3F-8E7ACBBB7D3D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Il2cpp|Any CPU = Il2cpp|Any CPU
+		Mono|Any CPU = Mono|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{BB6F3556-FE42-450F-AA3F-8E7ACBBB7D3D}.Il2cpp|Any CPU.ActiveCfg = Il2cpp|Any CPU
+		{BB6F3556-FE42-450F-AA3F-8E7ACBBB7D3D}.Il2cpp|Any CPU.Build.0 = Il2cpp|Any CPU
+		{BB6F3556-FE42-450F-AA3F-8E7ACBBB7D3D}.Mono|Any CPU.ActiveCfg = Mono|Any CPU
+		{BB6F3556-FE42-450F-AA3F-8E7ACBBB7D3D}.Mono|Any CPU.Build.0 = Mono|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F1F5DE3A-2527-40BD-905B-C93607048365}
+	EndGlobalSection
+EndGlobal
